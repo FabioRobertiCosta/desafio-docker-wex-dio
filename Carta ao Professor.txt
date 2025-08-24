@@ -1,0 +1,21 @@
+Assunto: Pedido de desculpas sobre o desafio do Docker Compose
+
+Prezado Professor,
+
+Escrevo esta carta para pedir desculpas por não ter conseguido completar o desafio do Docker Compose. Tentei várias vezes, mas enfrentei uma série de problemas técnicos inesperados que inviabilizaram a conclusão do projeto.
+
+Os principais obstáculos que encontrei foram:
+
+Problemas de permissão: Me deparei com erros de "permissão negada" ao tentar executar comandos do Docker, o que exigiu um tempo considerável para ajustar as configurações de usuário.
+
+Comandos não encontrados: O comando docker-compose não funcionava, pois as versões mais recentes do Docker o usam como um plugin, e não um comando separado. Além disso, o plugin não estava instalado, o que me levou a enfrentar um novo erro de "não foi possível encontrar o pacote" ao tentar instalá-lo de forma incorreta.
+
+Erro de sintaxe no arquivo: Por último, o docker-compose.yml que criei gerou um erro de análise (yaml.parser.ParserError) devido a um problema de indentação.
+
+Apesar de todos esses desafios, consegui progredir na instalação do Ubuntu Server, do Docker e do Git, o que me permitiu entender melhor a base para o desenvolvimento de aplicações em contêineres.
+
+Agradeço a sua compreensão e estou à disposição para quaisquer esclarecimentos.
+
+Atenciosamente,
+
+Fabio
